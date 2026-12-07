@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+psycopg[binary]
+pypdf
+google-genai
+python-dotenv
+pytest
+httpx
